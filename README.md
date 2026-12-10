@@ -37,7 +37,7 @@ San Francisco's grid faces compounding risks — seismic, extreme heat, flooding
 - CAISO historical load (load-profile shapes)
 - Standard IEEE test-feeder parameters (network structure)
 
-## Honest scope
+## Scope
 
 This is a **demonstration model on a representative network**, not a model of PG&E's actual distribution system — real feeder data is confidential and is not used or claimed here. Geography, hazards, facilities, and load shapes are real; the electrical topology is a standard test structure scaled to San Francisco conditions. Conclusions are about *relative* performance of interventions, not predictions about specific real equipment.
 
