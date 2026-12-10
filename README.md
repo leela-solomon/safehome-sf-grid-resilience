@@ -1,4 +1,4 @@
-# San Francisco Grid Stress Test
+# San Francisco Grid Resilience
 
 A resilience model of San Francisco's electricity grid under disaster conditions. The model stresses a representative distribution network — real city geography, published hazard maps, real critical-facility locations — with a major earthquake scenario, then tests which interventions (batteries, resilience-hub microgrids, targeted undergrounding) keep the most people and critical services powered, and which neighborhoods lose power first and for longest.
 
